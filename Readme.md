@@ -1,2 +1,1 @@
-My first git repo
-Second Entry 
+This is a new feature line
